@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Cortez-Holcomb69 🌙
 
-<!--
-**Cortez-Holcomb69/Cortez-Holcomb69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Learning by breaking.
 
-Here are some ideas to get you started:
+I'm a graphics programmer. Minimal code, maximal vibes. Writing from Quebec City, QC, Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Away from the keyboard
+
+- Loves tennis
+- Usually outside when the weather cooperates
+
+## Things I build with
+
+- Python & FastAPI, SQL, HTML & CSS, Python & PyTorch, Haskell, SQL & PostgreSQL, R
+
+## Quick intro
+
+- 💬 Ask me about performance
+- 📍 Based in Quebec City, QC, Canada
+- 🌱 Learning Danish and Serbian
+
+## Interests
+
+- open source
+- APIs
+- databases
+
+_Have a good one!_
